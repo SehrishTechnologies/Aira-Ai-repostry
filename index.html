@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#090909"><meta name="description" content="Aira AI — your personal voice-first AI companion.">
+<title>Aira AI</title><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+</head><body><main class="app-shell">
+<header class="topbar"><div class="brand-mark">A</div><div><h1>Aira <span>AI</span></h1><p class="tagline">Your personal companion</p></div><div class="status"><i></i><span id="statusText">Ready</span></div></header>
+<section class="welcome" id="welcome"><p class="eyebrow">HELLO, SALAR</p><h2>What’s on your mind?</h2><p>Talk to Aira or type a message below.</p><div class="suggestions"><button class="suggestion" data-prompt="Introduce yourself">Who are you?</button><button class="suggestion" data-prompt="Tell me a useful fact">Tell me a fact</button><button class="suggestion" data-prompt="Help me plan my day">Plan my day</button></div></section>
+<section class="chat" id="chat" aria-live="polite" aria-label="Conversation"></section>
+<p class="notice">Starter version: basic replies work offline. Connect an AI service later for full online conversations.</p>
+<form class="composer" id="chatForm"><button class="icon-button mic-button" id="micButton" type="button" aria-label="Speak">🎙</button><label class="sr-only" for="messageInput">Message Aira</label><input id="messageInput" type="text" placeholder="Message Aira…" autocomplete="off" maxlength="2000"><button class="send-button" type="submit" aria-label="Send message">➤</button></form>
+<footer>AIRA AI <span>•</span> BUILD 0.1</footer></main><script src="app.js" defer></script></body></html>
